@@ -1,0 +1,57 @@
+[
+  {
+    "meter_id": "M001",
+    "label": "Compteur Atelier A",
+    "unit": "kWh"
+  },
+  {
+    "meter_id": "M002",
+    "label": "Compteur Eau Process",
+    "unit": "m3"
+  },
+  {
+    "meter_id": "M003",
+    "label": "Gaz Chaudière 1",
+    "unit": "Nm3"
+  },
+  {
+    "meter_id": "M004",
+    "label": "Compresseur Air",
+    "unit": "Nm3"
+  },
+  {
+    "meter_id": "M005",
+    "label": "HVAC Bâtiment A",
+    "unit": "kWh"
+  },
+  {
+    "meter_id": "M006",
+    "label": "HVAC Bâtiment B",
+    "unit": "kWh"
+  },
+  {
+    "meter_id": "M007",
+    "label": "Pompe Eau Froid",
+    "unit": "m3"
+  },
+  {
+    "meter_id": "M008",
+    "label": "Chaudière 2",
+    "unit": "Nm3"
+  },
+  {
+    "meter_id": "M009",
+    "label": "Chaudière 3",
+    "unit": "Nm3"
+  },
+  {
+    "meter_id": "M010",
+    "label": "Production Ligne 1",
+    "unit": "kWh"
+  },
+  {
+    "meter_id": "M011",
+    "label": "Production Ligne 2",
+    "unit": "kWh"
+  }
+]

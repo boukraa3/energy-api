@@ -1,0 +1,112 @@
+[
+  {
+    "timestamp": "2025-10-06T05:01:00",
+    "meter_id": "M001",
+    "index_value": 10010
+  },
+  {
+    "timestamp": "2025-10-06T06:01:00",
+    "meter_id": "M001",
+    "index_value": 10025
+  },
+  {
+    "timestamp": "2025-10-06T05:01:00",
+    "meter_id": "M002",
+    "index_value": 10020
+  },
+  {
+    "timestamp": "2025-10-06T06:01:00",
+    "meter_id": "M002",
+    "index_value": 10035
+  },
+  {
+    "timestamp": "2025-10-06T05:01:00",
+    "meter_id": "M003",
+    "index_value": 10030
+  },
+  {
+    "timestamp": "2025-10-06T06:01:00",
+    "meter_id": "M003",
+    "index_value": 10045
+  },
+  {
+    "timestamp": "2025-10-06T05:01:00",
+    "meter_id": "M004",
+    "index_value": 10040
+  },
+  {
+    "timestamp": "2025-10-06T06:01:00",
+    "meter_id": "M004",
+    "index_value": 10055
+  },
+  {
+    "timestamp": "2025-10-06T05:01:00",
+    "meter_id": "M005",
+    "index_value": 10050
+  },
+  {
+    "timestamp": "2025-10-06T06:01:00",
+    "meter_id": "M005",
+    "index_value": 10065
+  },
+  {
+    "timestamp": "2025-10-06T05:01:00",
+    "meter_id": "M006",
+    "index_value": 10060
+  },
+  {
+    "timestamp": "2025-10-06T06:01:00",
+    "meter_id": "M006",
+    "index_value": 10075
+  },
+  {
+    "timestamp": "2025-10-06T05:01:00",
+    "meter_id": "M007",
+    "index_value": 10070
+  },
+  {
+    "timestamp": "2025-10-06T06:01:00",
+    "meter_id": "M007",
+    "index_value": 10085
+  },
+  {
+    "timestamp": "2025-10-06T05:01:00",
+    "meter_id": "M008",
+    "index_value": 10080
+  },
+  {
+    "timestamp": "2025-10-06T06:01:00",
+    "meter_id": "M008",
+    "index_value": 10095
+  },
+  {
+    "timestamp": "2025-10-06T05:01:00",
+    "meter_id": "M009",
+    "index_value": 10090
+  },
+  {
+    "timestamp": "2025-10-06T06:01:00",
+    "meter_id": "M009",
+    "index_value": 10105
+  },
+  {
+    "timestamp": "2025-10-06T05:01:00",
+    "meter_id": "M010",
+    "index_value": 10100
+  },
+  {
+    "timestamp": "2025-10-06T06:01:00",
+    "meter_id": "M010",
+    "index_value": 10115
+  },
+  {
+    "timestamp": "2025-10-06T05:01:00",
+    "meter_id": "M011",
+    "index_value": 10110
+  },
+  {
+    "timestamp": "2025-10-06T06:01:00",
+    "meter_id": "M011",
+    "index_value": 10125
+  }
+]
